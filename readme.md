@@ -35,7 +35,9 @@ Horizon Feedback is a customizable, private-label user feedback platform built w
    - Create a new Firebase project in the [Firebase Console](https://console.firebase.google.com/)
    - Enable Firestore and Authentication (with Google provider) in your Firebase project
    - Generate a new private key for your service account in Project Settings > Service Accounts
-   - Save the private key as `firebase-admin-key.json` in the root of your project
+   - Do not save the downloaded key file inside the project or commit it. Instead, put its JSON contents
+     (as a single line) in the `FIREBASE_SERVICE_ACCOUNT_KEY` environment variable in `.env.local`
+     (see step 4), which `lib/firebase.ts` reads. Key files are listed in `.gitignore`.
 
 4. Set up environment variables:
    Copy the `.env.example` file to `.env.local` and fill in the required values:
