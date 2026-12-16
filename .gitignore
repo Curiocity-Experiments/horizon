@@ -131,3 +131,15 @@ dist
 
 # MacOS
 .DS_Store
+
+# Service account / private key files (never commit credentials)
+firebase-admin-key.json
+*-adminsdk-*.json
+*service-account*.json
+*serviceAccount*.json
+*-credentials.json
+credentials.json
+curiocity-horizon-cloud-*.json
+*.pem
+*.p12
+*.key
